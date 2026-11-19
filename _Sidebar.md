@@ -14,6 +14,9 @@ Server#home-screen-bilderkarussell)
 * [3. Changelog](https://github.com/ikuseiGmbH/smart-village-app-app/wiki/3.-Changelog)
 * [4. Readme](https://github.com/ikuseiGmbH/smart-village-app-app/wiki/4.-Readme)
 
+* [5. Module](5.-Module)
+  * [5.1 Beteiligungsportal](5.1-Beteiligungsportal)
+
 ## Übersicht
 - [Smart-Village](https://github.com/ikuseiGmbH/smart-village-app/wiki/Home)
 
